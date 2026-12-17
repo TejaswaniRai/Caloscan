@@ -1,0 +1,111 @@
+food_label,kcal_per_100g,source_note
+apple,52,Approximate raw fruit reference; variety and preparation vary
+banana,89,Approximate raw fruit reference; variety and preparation vary
+lemon,29,Approximate raw fruit reference; variety and preparation vary
+orange,47,Approximate raw fruit reference; variety and preparation vary
+peach,39,Approximate raw fruit reference; variety and preparation vary
+pear,57,Approximate raw fruit reference; variety and preparation vary
+pineapple,50,Approximate raw fruit reference; variety and preparation vary
+pomegranate,83,Approximate raw fruit reference; variety and preparation vary
+strawberry,32,Approximate raw fruit reference; variety and preparation vary
+apple_pie,237,Approximate generic reference; varies by recipe
+baby_back_ribs,277,Approximate generic reference; varies by recipe
+baklava,428,Approximate generic reference; varies by recipe
+beef_carpaccio,150,Approximate generic reference; varies by recipe
+beef_tartare,180,Approximate generic reference; varies by recipe
+beet_salad,120,Approximate generic reference; varies by recipe
+beignets,400,Approximate generic reference; varies by recipe
+bibimbap,150,Approximate generic reference; varies by recipe
+bread_pudding,220,Approximate generic reference; varies by recipe
+breakfast_burrito,220,Approximate generic reference; varies by recipe
+bruschetta,180,Approximate generic reference; varies by recipe
+caesar_salad,180,Approximate generic reference; varies by recipe
+cannoli,350,Approximate generic reference; varies by recipe
+caprese_salad,150,Approximate generic reference; varies by recipe
+carrot_cake,415,Approximate generic reference; varies by recipe
+ceviche,100,Approximate generic reference; varies by recipe
+cheesecake,321,Approximate generic reference; varies by recipe
+cheese_plate,350,Approximate generic reference; varies by recipe
+chicken_curry,150,Approximate generic reference; varies by recipe
+chicken_quesadilla,280,Approximate generic reference; varies by recipe
+chicken_wings,290,Approximate generic reference; varies by recipe
+chocolate_cake,370,Approximate generic reference; varies by recipe
+chocolate_mousse,300,Approximate generic reference; varies by recipe
+churros,450,Approximate generic reference; varies by recipe
+clam_chowder,100,Approximate generic reference; varies by recipe
+club_sandwich,250,Approximate generic reference; varies by recipe
+crab_cakes,220,Approximate generic reference; varies by recipe
+creme_brulee,250,Approximate generic reference; varies by recipe
+croque_madame,270,Approximate generic reference; varies by recipe
+cup_cakes,400,Approximate generic reference; varies by recipe
+deviled_eggs,200,Approximate generic reference; varies by recipe
+donuts,400,Approximate generic reference; varies by recipe
+dumplings,200,Approximate generic reference; varies by recipe
+edamame,120,Approximate generic reference; varies by recipe
+eggs_benedict,220,Approximate generic reference; varies by recipe
+escargots,150,Approximate generic reference; varies by recipe
+falafel,330,Approximate generic reference; varies by recipe
+filet_mignon,220,Approximate generic reference; varies by recipe
+fish_and_chips,280,Approximate generic reference; varies by recipe
+foie_gras,460,Approximate generic reference; varies by recipe
+french_fries,310,Approximate generic reference; varies by recipe
+french_onion_soup,70,Approximate generic reference; varies by recipe
+french_toast,230,Approximate generic reference; varies by recipe
+fried_calamari,250,Approximate generic reference; varies by recipe
+fried_rice,180,Approximate generic reference; varies by recipe
+frozen_yogurt,160,Approximate generic reference; varies by recipe
+garlic_bread,350,Approximate generic reference; varies by recipe
+gnocchi,150,Approximate generic reference; varies by recipe
+greek_salad,130,Approximate generic reference; varies by recipe
+grilled_cheese_sandwich,300,Approximate generic reference; varies by recipe
+grilled_salmon,210,Approximate generic reference; varies by recipe
+guacamole,160,Approximate generic reference; varies by recipe
+gyoza,210,Approximate generic reference; varies by recipe
+hamburger,295,Approximate generic reference; varies by recipe
+hot_and_sour_soup,50,Approximate generic reference; varies by recipe
+hot_dog,290,Approximate generic reference; varies by recipe
+huevos_rancheros,160,Approximate generic reference; varies by recipe
+hummus,170,Approximate generic reference; varies by recipe
+ice_cream,207,Approximate generic reference; varies by recipe
+lasagna,160,Approximate generic reference; varies by recipe
+lobster_bisque,120,Approximate generic reference; varies by recipe
+lobster_roll_sandwich,220,Approximate generic reference; varies by recipe
+macaroni_and_cheese,165,Approximate generic reference; varies by recipe
+macarons,400,Approximate generic reference; varies by recipe
+miso_soup,40,Approximate generic reference; varies by recipe
+mussels,170,Approximate generic reference; varies by recipe
+nachos,300,Approximate generic reference; varies by recipe
+omelette,154,Approximate generic reference; varies by recipe
+onion_rings,330,Approximate generic reference; varies by recipe
+oysters,80,Approximate generic reference; varies by recipe
+pad_thai,180,Approximate generic reference; varies by recipe
+paella,160,Approximate generic reference; varies by recipe
+pancakes,225,Approximate generic reference; varies by recipe
+panna_cotta,250,Approximate generic reference; varies by recipe
+peking_duck,330,Approximate generic reference; varies by recipe
+pho,90,Approximate generic reference; varies by recipe
+pizza,266,Approximate generic reference; varies by recipe
+pork_chop,240,Approximate generic reference; varies by recipe
+poutine,250,Approximate generic reference; varies by recipe
+prime_rib,290,Approximate generic reference; varies by recipe
+pulled_pork_sandwich,250,Approximate generic reference; varies by recipe
+ramen,100,Approximate generic reference; varies by recipe
+ravioli,180,Approximate generic reference; varies by recipe
+red_velvet_cake,350,Approximate generic reference; varies by recipe
+risotto,166,Approximate generic reference; varies by recipe
+samosa,260,Approximate generic reference; varies by recipe
+sashimi,130,Approximate generic reference; varies by recipe
+scallops,111,Approximate generic reference; varies by recipe
+seaweed_salad,70,Approximate generic reference; varies by recipe
+shrimp_and_grits,170,Approximate generic reference; varies by recipe
+spaghetti_bolognese,160,Approximate generic reference; varies by recipe
+spaghetti_carbonara,250,Approximate generic reference; varies by recipe
+spring_rolls,150,Approximate generic reference; varies by recipe
+steak,250,Approximate generic reference; varies by recipe
+strawberry_shortcake,250,Approximate generic reference; varies by recipe
+sushi,140,Approximate generic reference; varies by recipe
+tacos,200,Approximate generic reference; varies by recipe
+takoyaki,200,Approximate generic reference; varies by recipe
+tiramisu,300,Approximate generic reference; varies by recipe
+tuna_tartare,130,Approximate generic reference; varies by recipe
+waffles,290,Approximate generic reference; varies by recipe

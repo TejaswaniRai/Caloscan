@@ -1,0 +1,518 @@
+﻿true_class,predicted_class,count
+chocolate cake,chocolate mousse,7
+pork chop,filet mignon,6
+fried calamari,onion rings,5
+hummus,chicken quesadilla,4
+ice cream,frozen yogurt,4
+lasagna,ravioli,4
+steak,filet mignon,4
+tiramisu,carrot cake,4
+beef tartare,tuna tartare,3
+beet salad,caesar salad,3
+breakfast burrito,omelette,3
+ceviche,tuna tartare,3
+chocolate mousse,chocolate cake,3
+filet mignon,steak,3
+french onion soup,lasagna,3
+fried rice,paella,3
+grilled cheese sandwich,club sandwich,3
+hamburger,hot dog,3
+lobster bisque,clam chowder,3
+pad thai,spaghetti bolognese,3
+scallops,crab cakes,3
+apple pie,french onion soup,2
+apple pie,waffles,2
+baby back ribs,pork chop,2
+beet salad,beef carpaccio,2
+beet salad,chocolate mousse,2
+beignets,donuts,2
+bread pudding,apple pie,2
+bread pudding,chocolate mousse,2
+bread pudding,french toast,2
+bread pudding,pancakes,2
+breakfast burrito,nachos,2
+bruschetta,eggs benedict,2
+caprese salad,ceviche,2
+carrot cake,chocolate mousse,2
+carrot cake,strawberry shortcake,2
+ceviche,caesar salad,2
+ceviche,risotto,2
+cheesecake,cup cakes,2
+cheese plate,foie gras,2
+cheese plate,sushi,2
+chicken curry,beef carpaccio,2
+chicken curry,gnocchi,2
+chicken curry,lobster bisque,2
+chocolate cake,cheesecake,2
+churros,beignets,2
+churros,fried calamari,2
+crab cakes,pork chop,2
+cup cakes,strawberry shortcake,2
+donuts,beignets,2
+donuts,cup cakes,2
+escargots,french onion soup,2
+falafel,crab cakes,2
+fish and chips,grilled salmon,2
+foie gras,scallops,2
+french toast,pancakes,2
+fried calamari,ravioli,2
+gnocchi,macaroni and cheese,2
+gnocchi,scallops,2
+greek salad,beet salad,2
+greek salad,caesar salad,2
+grilled salmon,pork chop,2
+gyoza,dumplings,2
+huevos rancheros,breakfast burrito,2
+hummus,escargots,2
+lobster roll sandwich,grilled salmon,2
+pad thai,grilled salmon,2
+paella,risotto,2
+peking duck,falafel,2
+peking duck,pork chop,2
+poutine,french fries,2
+prime rib,filet mignon,2
+ramen,huevos rancheros,2
+ramen,pho,2
+ravioli,gnocchi,2
+risotto,huevos rancheros,2
+samosa,garlic bread,2
+shrimp and grits,gnocchi,2
+shrimp and grits,huevos rancheros,2
+shrimp and grits,risotto,2
+steak,grilled salmon,2
+tacos,crab cakes,2
+tacos,falafel,2
+tiramisu,pancakes,2
+tuna tartare,beef tartare,2
+apple pie,cheese plate,1
+apple pie,cup cakes,1
+apple pie,garlic bread,1
+apple pie,grilled salmon,1
+apple pie,nachos,1
+apple pie,steak,1
+baby back ribs,beef tartare,1
+baby back ribs,donuts,1
+baby back ribs,fish and chips,1
+baby back ribs,grilled salmon,1
+baby back ribs,prime rib,1
+baby back ribs,steak,1
+baklava,apple pie,1
+baklava,bread pudding,1
+baklava,cannoli,1
+baklava,filet mignon,1
+baklava,foie gras,1
+baklava,garlic bread,1
+baklava,spring rolls,1
+beef carpaccio,club sandwich,1
+beef carpaccio,greek salad,1
+beef tartare,beet salad,1
+beef tartare,risotto,1
+beef tartare,spaghetti bolognese,1
+beet salad,caprese salad,1
+beet salad,crab cakes,1
+beet salad,panna cotta,1
+beet salad,spaghetti bolognese,1
+beignets,breakfast burrito,1
+bibimbap,chicken quesadilla,1
+bibimbap,croque madame,1
+bibimbap,hummus,1
+bibimbap,seaweed salad,1
+bread pudding,beignets,1
+bread pudding,caesar salad,1
+bread pudding,cannoli,1
+bread pudding,lasagna,1
+bread pudding,lobster bisque,1
+bread pudding,prime rib,1
+bread pudding,strawberry shortcake,1
+breakfast burrito,bruschetta,1
+breakfast burrito,dumplings,1
+breakfast burrito,falafel,1
+breakfast burrito,garlic bread,1
+breakfast burrito,tacos,1
+bruschetta,caprese salad,1
+bruschetta,chicken curry,1
+bruschetta,grilled salmon,1
+bruschetta,huevos rancheros,1
+bruschetta,lobster roll sandwich,1
+bruschetta,pizza,1
+bruschetta,scallops,1
+bruschetta,strawberry shortcake,1
+caesar salad,beet salad,1
+caesar salad,chicken quesadilla,1
+caesar salad,guacamole,1
+caesar salad,spaghetti carbonara,1
+cannoli,beignets,1
+cannoli,chocolate cake,1
+cannoli,chocolate mousse,1
+cannoli,french toast,1
+cannoli,grilled salmon,1
+cannoli,samosa,1
+cannoli,tiramisu,1
+caprese salad,beet salad,1
+caprese salad,bruschetta,1
+caprese salad,falafel,1
+caprese salad,scallops,1
+caprese salad,sushi,1
+caprese salad,takoyaki,1
+carrot cake,baby back ribs,1
+carrot cake,chocolate cake,1
+carrot cake,cup cakes,1
+carrot cake,hummus,1
+carrot cake,tiramisu,1
+ceviche,crab cakes,1
+ceviche,fried rice,1
+ceviche,ravioli,1
+ceviche,sushi,1
+cheesecake,apple pie,1
+cheesecake,carrot cake,1
+cheesecake,chocolate cake,1
+cheesecake,chocolate mousse,1
+cheesecake,french toast,1
+cheese plate,carrot cake,1
+cheese plate,chicken quesadilla,1
+cheese plate,chocolate mousse,1
+cheese plate,lobster roll sandwich,1
+cheese plate,macarons,1
+chicken curry,frozen yogurt,1
+chicken curry,huevos rancheros,1
+chicken curry,ice cream,1
+chicken curry,ravioli,1
+chicken curry,scallops,1
+chicken quesadilla,beignets,1
+chicken quesadilla,breakfast burrito,1
+chicken quesadilla,greek salad,1
+chicken quesadilla,grilled cheese sandwich,1
+chicken quesadilla,nachos,1
+chicken quesadilla,tacos,1
+chicken wings,breakfast burrito,1
+chicken wings,bruschetta,1
+chicken wings,nachos,1
+chicken wings,samosa,1
+chocolate cake,apple pie,1
+chocolate cake,panna cotta,1
+chocolate cake,waffles,1
+chocolate mousse,beignets,1
+chocolate mousse,chicken curry,1
+chocolate mousse,cup cakes,1
+chocolate mousse,garlic bread,1
+chocolate mousse,panna cotta,1
+chocolate mousse,red velvet cake,1
+chocolate mousse,steak,1
+churros,apple pie,1
+churros,chicken quesadilla,1
+churros,filet mignon,1
+churros,tiramisu,1
+clam chowder,paella,1
+club sandwich,ceviche,1
+club sandwich,chicken quesadilla,1
+club sandwich,lobster roll sandwich,1
+club sandwich,spaghetti bolognese,1
+crab cakes,carrot cake,1
+crab cakes,steak,1
+creme brulee,lobster bisque,1
+creme brulee,pancakes,1
+creme brulee,panna cotta,1
+croque madame,bruschetta,1
+croque madame,cannoli,1
+croque madame,dumplings,1
+croque madame,garlic bread,1
+croque madame,huevos rancheros,1
+cup cakes,chocolate mousse,1
+deviled eggs,bruschetta,1
+deviled eggs,eggs benedict,1
+deviled eggs,scallops,1
+donuts,ice cream,1
+dumplings,chocolate mousse,1
+dumplings,french fries,1
+dumplings,pho,1
+dumplings,pulled pork sandwich,1
+dumplings,ravioli,1
+edamame,beef carpaccio,1
+edamame,guacamole,1
+eggs benedict,crab cakes,1
+eggs benedict,croque madame,1
+eggs benedict,foie gras,1
+eggs benedict,lasagna,1
+escargots,beef carpaccio,1
+escargots,takoyaki,1
+falafel,caprese salad,1
+falafel,nachos,1
+falafel,tacos,1
+filet mignon,beef tartare,1
+filet mignon,chocolate cake,1
+filet mignon,chocolate mousse,1
+filet mignon,escargots,1
+filet mignon,foie gras,1
+filet mignon,pho,1
+filet mignon,prime rib,1
+fish and chips,chicken wings,1
+fish and chips,hamburger,1
+fish and chips,spring rolls,1
+foie gras,beef carpaccio,1
+foie gras,beef tartare,1
+foie gras,caesar salad,1
+foie gras,carrot cake,1
+foie gras,cheesecake,1
+foie gras,chocolate cake,1
+foie gras,chocolate mousse,1
+foie gras,filet mignon,1
+foie gras,fried calamari,1
+foie gras,garlic bread,1
+foie gras,grilled salmon,1
+foie gras,hummus,1
+foie gras,strawberry shortcake,1
+foie gras,tacos,1
+french fries,cheese plate,1
+french fries,spring rolls,1
+french onion soup,clam chowder,1
+french onion soup,creme brulee,1
+french onion soup,lobster bisque,1
+french onion soup,paella,1
+french onion soup,pho,1
+french onion soup,pizza,1
+french toast,baby back ribs,1
+french toast,cannoli,1
+french toast,garlic bread,1
+french toast,grilled cheese sandwich,1
+fried calamari,apple pie,1
+fried calamari,fish and chips,1
+fried calamari,peking duck,1
+fried rice,beignets,1
+fried rice,risotto,1
+frozen yogurt,ice cream,1
+garlic bread,chicken quesadilla,1
+garlic bread,escargots,1
+garlic bread,guacamole,1
+garlic bread,hummus,1
+garlic bread,omelette,1
+garlic bread,peking duck,1
+garlic bread,pizza,1
+garlic bread,shrimp and grits,1
+gnocchi,caesar salad,1
+gnocchi,clam chowder,1
+gnocchi,paella,1
+gnocchi,ravioli,1
+gnocchi,risotto,1
+gnocchi,shrimp and grits,1
+gnocchi,steak,1
+greek salad,ceviche,1
+greek salad,gnocchi,1
+greek salad,nachos,1
+greek salad,sashimi,1
+greek salad,tacos,1
+grilled cheese sandwich,breakfast burrito,1
+grilled cheese sandwich,clam chowder,1
+grilled cheese sandwich,fish and chips,1
+grilled cheese sandwich,garlic bread,1
+grilled cheese sandwich,grilled salmon,1
+grilled cheese sandwich,hot dog,1
+grilled cheese sandwich,spring rolls,1
+grilled salmon,caprese salad,1
+grilled salmon,club sandwich,1
+grilled salmon,foie gras,1
+grilled salmon,gnocchi,1
+grilled salmon,grilled cheese sandwich,1
+grilled salmon,lobster roll sandwich,1
+grilled salmon,risotto,1
+grilled salmon,tuna tartare,1
+guacamole,tacos,1
+gyoza,baby back ribs,1
+gyoza,garlic bread,1
+gyoza,guacamole,1
+gyoza,omelette,1
+gyoza,onion rings,1
+gyoza,peking duck,1
+gyoza,spring rolls,1
+gyoza,takoyaki,1
+hamburger,chicken wings,1
+hamburger,club sandwich,1
+hamburger,onion rings,1
+hamburger,pulled pork sandwich,1
+hamburger,steak,1
+hamburger,sushi,1
+hot and sour soup,lobster bisque,1
+hot and sour soup,pho,1
+hot dog,fried rice,1
+hot dog,hamburger,1
+hot dog,nachos,1
+hot dog,strawberry shortcake,1
+huevos rancheros,croque madame,1
+huevos rancheros,omelette,1
+huevos rancheros,paella,1
+huevos rancheros,ravioli,1
+huevos rancheros,samosa,1
+huevos rancheros,tacos,1
+hummus,peking duck,1
+hummus,risotto,1
+ice cream,carrot cake,1
+ice cream,churros,1
+ice cream,deviled eggs,1
+ice cream,falafel,1
+ice cream,panna cotta,1
+lasagna,huevos rancheros,1
+lasagna,pizza,1
+lobster bisque,french onion soup,1
+lobster bisque,macarons,1
+lobster roll sandwich,nachos,1
+lobster roll sandwich,pulled pork sandwich,1
+macaroni and cheese,carrot cake,1
+macaroni and cheese,ceviche,1
+macaroni and cheese,clam chowder,1
+macaroni and cheese,french onion soup,1
+macaroni and cheese,garlic bread,1
+macaroni and cheese,gnocchi,1
+macaroni and cheese,lasagna,1
+macaroni and cheese,nachos,1
+macaroni and cheese,omelette,1
+macaroni and cheese,pizza,1
+macarons,frozen yogurt,1
+miso soup,hot and sour soup,1
+mussels,caprese salad,1
+mussels,ceviche,1
+mussels,foie gras,1
+mussels,oysters,1
+mussels,ramen,1
+mussels,samosa,1
+mussels,waffles,1
+nachos,hot dog,1
+nachos,huevos rancheros,1
+nachos,pizza,1
+omelette,croque madame,1
+omelette,fish and chips,1
+omelette,lasagna,1
+omelette,macaroni and cheese,1
+omelette,paella,1
+omelette,sashimi,1
+onion rings,fried calamari,1
+oysters,escargots,1
+oysters,mussels,1
+pad thai,fried calamari,1
+pad thai,paella,1
+pad thai,pho,1
+paella,fried calamari,1
+paella,mussels,1
+paella,pad thai,1
+paella,sashimi,1
+pancakes,apple pie,1
+pancakes,beet salad,1
+pancakes,cheesecake,1
+pancakes,creme brulee,1
+pancakes,french toast,1
+pancakes,lobster bisque,1
+pancakes,waffles,1
+panna cotta,carrot cake,1
+panna cotta,ceviche,1
+panna cotta,cheesecake,1
+panna cotta,greek salad,1
+panna cotta,ice cream,1
+panna cotta,lasagna,1
+panna cotta,macarons,1
+panna cotta,scallops,1
+peking duck,chicken wings,1
+peking duck,foie gras,1
+peking duck,french toast,1
+peking duck,hot dog,1
+pho,bibimbap,1
+pho,huevos rancheros,1
+pizza,huevos rancheros,1
+pizza,waffles,1
+pork chop,bread pudding,1
+pork chop,chicken curry,1
+pork chop,foie gras,1
+pork chop,hamburger,1
+pork chop,peking duck,1
+pork chop,scallops,1
+pork chop,steak,1
+poutine,chicken wings,1
+poutine,omelette,1
+prime rib,crab cakes,1
+prime rib,grilled salmon,1
+prime rib,nachos,1
+prime rib,onion rings,1
+prime rib,steak,1
+pulled pork sandwich,croque madame,1
+pulled pork sandwich,grilled cheese sandwich,1
+pulled pork sandwich,prime rib,1
+ramen,chicken curry,1
+ramen,miso soup,1
+ravioli,chicken curry,1
+ravioli,hot and sour soup,1
+ravioli,omelette,1
+ravioli,pancakes,1
+red velvet cake,chocolate mousse,1
+red velvet cake,ice cream,1
+red velvet cake,tiramisu,1
+risotto,beet salad,1
+risotto,ceviche,1
+risotto,crab cakes,1
+risotto,escargots,1
+risotto,falafel,1
+risotto,fried calamari,1
+risotto,fried rice,1
+risotto,macaroni and cheese,1
+risotto,shrimp and grits,1
+risotto,tuna tartare,1
+samosa,beet salad,1
+samosa,falafel,1
+samosa,omelette,1
+samosa,pancakes,1
+sashimi,ice cream,1
+sashimi,sushi,1
+scallops,beef carpaccio,1
+scallops,ceviche,1
+scallops,gnocchi,1
+scallops,ravioli,1
+scallops,risotto,1
+seaweed salad,beet salad,1
+seaweed salad,caesar salad,1
+seaweed salad,chocolate cake,1
+seaweed salad,falafel,1
+seaweed salad,pad thai,1
+seaweed salad,tacos,1
+seaweed salad,tuna tartare,1
+shrimp and grits,clam chowder,1
+shrimp and grits,fried calamari,1
+shrimp and grits,nachos,1
+shrimp and grits,ravioli,1
+spaghetti bolognese,pad thai,1
+spaghetti bolognese,risotto,1
+spaghetti carbonara,beet salad,1
+spring rolls,beignets,1
+spring rolls,breakfast burrito,1
+spring rolls,samosa,1
+steak,chocolate mousse,1
+steak,foie gras,1
+steak,french toast,1
+steak,mussels,1
+steak,pork chop,1
+strawberry shortcake,cheesecake,1
+strawberry shortcake,chocolate mousse,1
+strawberry shortcake,frozen yogurt,1
+strawberry shortcake,ice cream,1
+strawberry shortcake,panna cotta,1
+strawberry shortcake,red velvet cake,1
+strawberry shortcake,tiramisu,1
+sushi,grilled cheese sandwich,1
+sushi,spring rolls,1
+tacos,breakfast burrito,1
+tacos,chicken quesadilla,1
+tacos,fried rice,1
+tacos,lobster roll sandwich,1
+tacos,peking duck,1
+tacos,spring rolls,1
+tacos,tuna tartare,1
+takoyaki,beignets,1
+takoyaki,chocolate mousse,1
+takoyaki,pizza,1
+tiramisu,baklava,1
+tiramisu,beignets,1
+tiramisu,chocolate mousse,1
+tuna tartare,bruschetta,1
+tuna tartare,eggs benedict,1
+tuna tartare,foie gras,1
+tuna tartare,lobster bisque,1
+tuna tartare,samosa,1
+waffles,apple pie,1
+waffles,chicken quesadilla,1
+waffles,scallops,1
+waffles,steak,1

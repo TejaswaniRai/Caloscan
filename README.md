@@ -4,9 +4,9 @@ Upload a food photo, check the suggested food, enter the portion weight, and get
 
 ## Dataset and model
 
-Food recognition uses the pretrained [EfficientNetB0-Food101 model](https://huggingface.co/ml-debi/EfficientNetB0-Food101). Accuracy reports use the [Food-101 dataset](https://huggingface.co/datasets/ethz/food101), which has 101 food categories and about 101,000 images. The app also checks ImageNet for common whole fruits, since Food-101 focuses on prepared dishes.
+Food recognition uses the pretrained [EfficientNetB0-Food101 model](https://huggingface.co/ml-debi/EfficientNetB0-Food101). Accuracy reports use the [Food-101 dataset](https://huggingface.co/datasets/ethz/food101), with 101 food categories and about 101,000 images. The app also checks ImageNet for common fruits, since Food-101 focuses on prepared dishes.
 
-## Run the app
+## Run locally
 
 ```powershell
 py -m venv .venv
@@ -15,7 +15,15 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The models download the first time they are used. The Food-101 validation split is downloaded when you generate accuracy reports, not when the app starts.
+Open the local URL shown in the terminal. Upload a food photo, enter its weight, and select **Recognize food and estimate calories**. On the first recognition, the Food-101 model downloads from Hugging Face and Keras downloads the ImageNet weights. The validation dataset is only downloaded when generating accuracy reports.
+
+## Deploy on Streamlit Community Cloud
+
+1. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub.
+2. Select **Create app**, then choose `TejaswaniRai/Caloscan`, branch `main`, and `app.py`.
+3. In **Advanced settings**, choose Python 3.12, then deploy. Dependencies are installed from the root `requirements.txt`.
+
+The model and dataset are public, so no Hugging Face token is needed. The first recognition may take longer while the model weights download. The app's SQLite file stores history and nutrition edits locally; Community Cloud does not guarantee local files persist across restarts. Use a hosted database if that data must be kept.
 
 ## Accuracy charts
 

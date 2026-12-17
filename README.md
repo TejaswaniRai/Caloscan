@@ -77,16 +77,32 @@ accuracy on arbitrary photos; rerunning the report replaces them.
 
 ## Image-to-result flow
 
-1. Upload a JPG, PNG, or WebP image (up to 10 MB).
-2. The image is orientation-corrected, converted to RGB, and resized to the
-   model's input dimensions.
-3. The model returns Food-101 class scores; the app displays the top five
-   matches with confidence.
-4. Choose the most suitable match or correct it using the food selector, then
-   enter the portion weight in grams.
-5. Calories are calculated as `portion grams × kcal per 100 g ÷ 100`.
-6. Results can be saved to local SQLite history. Uploaded image bytes are not
-   stored.
+```mermaid
+flowchart TD
+    A([Start]) --> B[Upload food image and enter portion weight]
+    B --> C{Valid image type, size, and dimensions?}
+    C -->|No| D[Show validation error]
+    C -->|Yes| E[Decode image, apply EXIF orientation, convert to RGB, resize to 224 by 224]
+    E --> F[Run Food-101 and ImageNet models]
+    F --> G[Food-101 dish predictions]
+    F --> H[ImageNet general-image predictions]
+    G --> I{Mapped produce prediction with at least 15 percent confidence?}
+    H --> I
+    I -->|Yes| J[Offer mapped produce prediction]
+    I -->|No| K[Use Food-101 dish predictions]
+    J --> L[Review suggestions and select or correct food]
+    K --> L
+    L --> M[Look up nutrition value in kcal per 100 g]
+    M --> N[Calculate portion grams times kcal per 100 g divided by 100]
+    N --> O[Display food, confidence or manual selection, and calorie estimate]
+    O --> P{Save result?}
+    P -->|Yes| Q[Store result fields in local SQLite; image is not stored]
+    P -->|No| R([Done])
+    Q --> R
+```
+
+The app accepts JPG, PNG, and WebP files up to 10 MB and 40 megapixels. The
+user can correct the predicted food before the estimate is calculated.
 
 ## Database and estimate limitations
 

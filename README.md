@@ -1,4 +1,4 @@
-# Foodie
+# Caloscan
 
 Upload a food photo, check the suggested food, enter the portion weight, and get an approximate calorie estimate.
 

@@ -65,6 +65,7 @@ if submitted:
     st.session_state.pop("food_image", None)
     st.session_state.pop("food_portion_grams", None)
     st.session_state.pop("saved_result", None)
+    st.session_state.pop("food_estimate_selection", None)
     if uploaded_file is None:
         st.error("Choose an image before starting recognition.")
     elif uploaded_file.size > MAX_IMAGE_BYTES:
@@ -190,6 +191,7 @@ if "food_predictions" in st.session_state:
             "Food used for calorie estimate",
             options=available_foods,
             format_func=lambda label: label.replace("_", " ").title(),
+            key="food_estimate_selection",
         )
         selected_confidence = dict(predictions).get(selected_label)
         nutrition = get_nutrition(selected_label)

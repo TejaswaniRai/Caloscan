@@ -21,8 +21,21 @@ IMAGENET_FOOD_LABELS = {
     "peach": "peach",
     "pear": "pear",
     "pomegranate": "pomegranate",
+    "artichoke": "artichoke",
+    "acorn squash": "acorn_squash",
+    "bell pepper": "bell_pepper",
+    "broccoli": "broccoli",
+    "butternut squash": "butternut_squash",
+    "cauliflower": "cauliflower",
+    "cucumber": "cucumber",
+    "head cabbage": "cabbage",
+    "potato": "potato",
+    "spaghetti squash": "spaghetti_squash",
+    "zucchini": "zucchini",
 }
 MIN_PRODUCE_CONFIDENCE = 0.15
+MIN_FOOD101_CONFIDENCE = 0.5
+MIN_IMAGENET_DISAGREEMENT_CONFIDENCE = 0.6
 
 
 def load_food_models_and_labels() -> tuple[Any, list[str], Any]:
@@ -147,8 +160,33 @@ def select_food_predictions(
     food101_predictions: list[tuple[str, float]],
     imagenet_predictions: list[tuple[str, float]],
 ) -> tuple[list[tuple[str, float]], str]:
+    produce_predictions = []
+    seen_labels = set()
     for imagenet_label, confidence in imagenet_predictions:
         nutrition_label = IMAGENET_FOOD_LABELS.get(imagenet_label.casefold())
-        if nutrition_label and confidence >= MIN_PRODUCE_CONFIDENCE:
-            return [(nutrition_label, confidence)], "ImageNet produce check"
-    return food101_predictions, "Food-101 dish classifier"
+        if (
+            nutrition_label
+            and nutrition_label not in seen_labels
+            and confidence >= MIN_PRODUCE_CONFIDENCE
+        ):
+            produce_predictions.append((nutrition_label, confidence))
+            seen_labels.add(nutrition_label)
+    if produce_predictions:
+        return produce_predictions[:3], "ImageNet produce check"
+    if not food101_predictions:
+        return [], "Unknown food"
+    if imagenet_predictions:
+        imagenet_label = "_".join(
+            imagenet_predictions[0][0].casefold().replace("-", " ").split()
+        )
+        food101_label = "_".join(
+            food101_predictions[0][0].casefold().replace("-", " ").split()
+        )
+        if (
+            imagenet_predictions[0][1] >= MIN_IMAGENET_DISAGREEMENT_CONFIDENCE
+            and imagenet_label != food101_label
+        ):
+            return [], "Unknown food"
+    if food101_predictions[0][1] < MIN_FOOD101_CONFIDENCE:
+        return [], "Unknown food"
+    return food101_predictions[:3], "Food-101 dish classifier"

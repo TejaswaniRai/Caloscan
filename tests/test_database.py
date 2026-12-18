@@ -24,11 +24,23 @@ class DatabaseTests(unittest.TestCase):
 
     def test_initialization_seeds_food101_and_produce_records(self):
         records = list_nutrition(self.database_path)
-        self.assertEqual(len(records), 110)
+        self.assertEqual(len(records), 133)
         self.assertEqual(
             get_nutrition("Apple Pie", self.database_path)["food_label"], "apple_pie"
         )
         self.assertEqual(get_nutrition("apple", self.database_path)["food_label"], "apple")
+        self.assertEqual(
+            get_nutrition("cabbage", self.database_path)["kcal_per_100g"], 25
+        )
+        self.assertEqual(
+            get_nutrition("cauliflower", self.database_path)["kcal_per_100g"], 25
+        )
+        self.assertEqual(
+            get_nutrition("cucumber", self.database_path)["kcal_per_100g"], 15
+        )
+        self.assertEqual(
+            get_nutrition("potato", self.database_path)["kcal_per_100g"], 77
+        )
         apple_kcal = get_nutrition("apple", self.database_path)["kcal_per_100g"]
         self.assertEqual(calculate_calories(100, apple_kcal), 52.0)
 

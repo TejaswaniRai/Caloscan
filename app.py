@@ -82,8 +82,10 @@ if submitted:
         else:
             try:
                 model, labels, general_model = get_model_and_labels()
-                food101_predictions = predict_top_k(image, model, labels)
-                imagenet_predictions = predict_imagenet_top_k(image, general_model)
+                food101_predictions = predict_top_k(image, model, labels, top_k=3)
+                imagenet_predictions = predict_imagenet_top_k(
+                    image, general_model, top_k=5
+                )
                 predictions, prediction_source = select_food_predictions(
                     food101_predictions, imagenet_predictions
                 )
@@ -110,18 +112,39 @@ if "food_predictions" in st.session_state:
     )
     st.subheader("Recognition results")
     st.caption(f"Recognition source: {prediction_source}")
-    st.dataframe(
-        [
-            {
-                "Food": label.replace("_", " ").title(),
-                "Confidence": f"{confidence:.1%}",
-            }
-            for label, confidence in predictions
-        ],
-        hide_index=True,
-        use_container_width=True,
-    )
-    if prediction_source == "ImageNet produce check":
+    if not predictions:
+        st.warning("Food not recognised. Please upload another image.")
+        st.caption(
+            "The models could not confidently agree on a supported food. "
+            "No calorie estimate was generated."
+        )
+        st.caption("Food-101 dish-model guesses (not confirmed):")
+        st.dataframe(
+            [
+                {
+                    "Food": label.replace("_", " ").title(),
+                    "Confidence": f"{confidence:.1%}",
+                }
+                for label, confidence in st.session_state.get(
+                    "food101_alternatives", []
+                )[:3]
+            ],
+            hide_index=True,
+            use_container_width=True,
+        )
+    else:
+        st.dataframe(
+            [
+                {
+                    "Food": label.replace("_", " ").title(),
+                    "Confidence": f"{confidence:.1%}",
+                }
+                for label, confidence in predictions
+            ],
+            hide_index=True,
+            use_container_width=True,
+        )
+    if predictions and prediction_source == "ImageNet produce check":
         with st.expander("Food-101 dish-model guesses"):
             st.caption(
                 "Food-101 recognizes dishes, not whole fruit; these are shown "
@@ -149,72 +172,74 @@ if "food_predictions" in st.session_state:
                 }
                 for label, confidence in st.session_state.get(
                     "imagenet_alternatives", []
-                )
+                )[:3]
             ],
             hide_index=True,
             use_container_width=True,
         )
-    prediction_labels = [label for label, _ in predictions]
-    available_foods = list(
-        dict.fromkeys(
-            prediction_labels
-            + [record["food_label"] for record in list_nutrition()]
-        )
-    )
-    selected_label = st.selectbox(
-        "Food used for calorie estimate",
-        options=available_foods,
-        format_func=lambda label: label.replace("_", " ").title(),
-    )
-    selected_confidence = dict(predictions).get(selected_label)
-    nutrition = get_nutrition(selected_label)
-    if nutrition is None:
-        st.error(
-            "No nutrition record exists for this food. Add it to the "
-            "local nutrition database before estimating calories."
-        )
-    else:
-        estimated_kcal = calculate_calories(
-            float(portion_grams), float(nutrition["kcal_per_100g"])
-        )
-        st.metric(
-            "Estimated calories",
-            f"{estimated_kcal:.0f} kcal",
-            help=(
-                f"{portion_grams} g × "
-                f"{nutrition['kcal_per_100g']:.0f} kcal / 100 g"
-            ),
-        )
-        confidence_note = (
-            f"{selected_confidence:.1%} model confidence"
-            if selected_confidence is not None
-            else "manually selected"
-        )
-        st.caption(
-            f"{selected_label.replace('_', ' ').title()} · {confidence_note} · "
-            f"{nutrition['kcal_per_100g']:.0f} kcal per 100 g"
-        )
-        if selected_confidence is not None and selected_confidence < 0.5:
-            st.warning(
-                "The model is uncertain. Correct the food choice above before "
-                "using this calorie estimate."
+    if predictions:
+        prediction_labels = [label for label, _ in predictions]
+        available_foods = list(
+            dict.fromkeys(
+                prediction_labels
+                + [record["food_label"] for record in list_nutrition()]
             )
-        current_result = (selected_label, selected_confidence, portion_grams)
-        if st.button("Save result to history"):
-            record_prediction(
-                selected_label,
-                selected_confidence or 0.0,
-                float(portion_grams),
-                estimated_kcal,
+        )
+    if predictions:
+        selected_label = st.selectbox(
+            "Food used for calorie estimate",
+            options=available_foods,
+            format_func=lambda label: label.replace("_", " ").title(),
+        )
+        selected_confidence = dict(predictions).get(selected_label)
+        nutrition = get_nutrition(selected_label)
+        if nutrition is None:
+            st.error(
+                "No nutrition record exists for this food. Add it to the "
+                "local nutrition database before estimating calories."
             )
-            st.session_state["saved_result"] = current_result
-        if st.session_state.get("saved_result") == current_result:
-            st.success("Result saved. The uploaded image is not stored.")
+        else:
+            estimated_kcal = calculate_calories(
+                float(portion_grams), float(nutrition["kcal_per_100g"])
+            )
+            st.metric(
+                "Estimated calories",
+                f"{estimated_kcal:.0f} kcal",
+                help=(
+                    f"{portion_grams} g × "
+                    f"{nutrition['kcal_per_100g']:.0f} kcal / 100 g"
+                ),
+            )
+            confidence_note = (
+                f"{selected_confidence:.1%} model confidence"
+                if selected_confidence is not None
+                else "manually selected"
+            )
+            st.caption(
+                f"{selected_label.replace('_', ' ').title()} · {confidence_note} · "
+                f"{nutrition['kcal_per_100g']:.0f} kcal per 100 g"
+            )
+            if selected_confidence is not None and selected_confidence < 0.5:
+                st.warning(
+                    "The model is uncertain. Correct the food choice above before "
+                    "using this calorie estimate."
+                )
+            current_result = (selected_label, selected_confidence, portion_grams)
+            if st.button("Save result to history"):
+                record_prediction(
+                    selected_label,
+                    selected_confidence or 0.0,
+                    float(portion_grams),
+                    estimated_kcal,
+                )
+                st.session_state["saved_result"] = current_result
+            if st.session_state.get("saved_result") == current_result:
+                st.success("Result saved. The uploaded image is not stored.")
 
 with st.expander("Nutrition database"):
     st.caption(
-        "Edit the reference kcal per 100 g for any Food-101 class. Changes are "
-        "stored in the local SQLite database."
+        "Edit the reference kcal per 100 g for supported dishes and produce. "
+        "Changes are stored in the local SQLite database."
     )
     nutrition_records = list_nutrition()
     if nutrition_records:
